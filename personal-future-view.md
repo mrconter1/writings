@@ -39,6 +39,8 @@ This document was written by me, Rasmus Lindahl, on 2025-10-13. In this I will, 
 
 * Bci, blinds ight, speech, dream recording/playback
 
+## GPS
+
 ## Communication
 
 ### Satellite
