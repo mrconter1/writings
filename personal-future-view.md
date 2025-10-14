@@ -24,6 +24,14 @@ OS wise, I am leaning towards the OS being streamed and running fully in the clo
 
 Something like ChatGPT will definitely have hooks and the ability to interact with your phone and computer. Perhaps using it's own virtual desktop to interact with it. This is on the verge right now but not yet here. 
 
+Given the speed of AI development from text to image to video to world models. I fully expect the average Joe to be able to play with world models. And by this I mean that you easily will be able to very realistically simulate a roman siege from the perspective of a commander. Using ordinary computer input and perhaps voice. When it comes to video I do find some of the videos created with Sora 2 to be funny. I am curious if we will see mass consumption of synthetic content. Like will we ever see a top grossing movie that is fully synthetic. I think it definitely will be possible to but will it be embraced and/or accepted? I guess the same applies to music. We seem to be on the verge to that as well now. And I think that some has been streamed a lot. But it's not quite there technologically.
+
+I also think that one thing that generative AI today very much lack is the ability to create something truly meaningful. We are at a time where you can create a portrait with a prompt and develop an app with a sentence. But that doesn't mean it is useful or touching. A lot of this feels like you would put the average person in charge of a music studio or robotics team. It would not create such a good job. It wouldn't truly innovate. If we can solve that we would basically have infinite meaningful content for us. But to continue, OpenAI is talking about creating something like a TikTok platform for Sora 2 videos. That might actually take off. We'll see.
+
+Battery wise I think that we will have a couple of times of improvement over my lifetime. Right now, state-of-the-art quad-copters can fly for around 30 minutes. It think that this will increase to at least 60 minutes within at least 10 to 15 years. And even more long-term 90 minutes. But I'm not sure we'll see more than that within the coming 30 years.
+
+I am very much eager to see smartphone battery increase. We have improved it a lot during recent years but we also use more energy. Faster charging time is definitely a big improver. Right now you can charge a lot typically in only 30 minutes. But I think most phones will be able to charge a day of battery time in 10 minutes ten years from now. Also, using a projected screen from AR glasses in combination with cloud would also reduce battery need a lot. When it comes to wireless charging I want it, but I'm not sure we'll see it. It is possible but it feels like the energy loss is too great. *Perhaps* we'll see something akin to lasers in home and public spaces which focus on a certain square centimeter on the back of the phone. Perhaps most surfaces will allow you to charge the phone.
+
 ## Robotics
 
 ## Energy
