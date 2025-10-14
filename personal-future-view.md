@@ -10,11 +10,9 @@ This document was written by me, Rasmus Lindahl, on 2025-10-13. In this I will, 
 
 I have
 
-## Self-driving Cars
+-----------------
 
-I have personally seriously overestimated how fast this will happen. Personally right now, I doubt by far that we will have it by 2030, aka in five years. Elon Musk has said "next year" for ten years now, and while I don't see why this wouldn't be possible from a technical perspective it seems harder than we think. Waymo has honestly made strides during recent years and seem to be operating autonomously in certain cities. I was originally leaning towards perhaps 2040 but 2035 might feel more reasonable where you *generally* see it out in traffic in *personal* cars. But to be on the safe side of things I will say 2040 when we definitely see it out in traffic if you take a walk in Stockholm in personally owned cars.
-
-## Mobile Phones
+I have personally seriously overestimated how fast self-driving would happen. Personally right now, I doubt by far that we will have it by 2030, aka in five years. Elon Musk has said "next year" for ten years now, and while I don't see why this wouldn't be possible from a technical perspective it seems harder than we think. Waymo has honestly made strides during recent years and seem to be operating autonomously in certain cities. I was originally leaning towards perhaps 2040 but 2035 might feel more reasonable where you *generally* see it out in traffic in *personal* cars. But to be on the safe side of things I will say 2040 when we definitely see it out in traffic if you take a walk in Stockholm in personally owned cars.
 
 Right now, smartphones has been an integrate part of most people's life since almost 10 years back. Quite amazing actually. And describing things forward I will basically just throw myself out into random plausible (and non-plausible) possibilities. Just to start things off, e-display (or similar that only use energy on image change) on the back on the phone and/or integrated into the display. I don't *think* this will be the case. It would definitely be possible but I personally just find it feeling a bit off long-term. Now communication wise I think, given what I know there, there won't be *any* drops/perceived degradations in connectivity 2035. It is ridiculously good now but not perfect. In some houses or deep underground it sometimes fail. Is quite an easily solved problem. I do think the form factor will stay mostly the same. I think. I don't think phones will disappear but will rather become a compliment to, say, AR glasses.
 
