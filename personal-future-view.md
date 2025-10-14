@@ -30,6 +30,13 @@ Battery wise I think that we will have a couple of times of improvement over my 
 
 I am very much eager to see smartphone battery increase. We have improved it a lot during recent years but we also use more energy. Faster charging time is definitely a big improver. Right now you can charge a lot typically in only 30 minutes. But I think most phones will be able to charge a day of battery time in 10 minutes ten years from now. Also, using a projected screen from AR glasses in combination with cloud would also reduce battery need a lot. When it comes to wireless charging I want it, but I'm not sure we'll see it. It is possible but it feels like the energy loss is too great. *Perhaps* we'll see something akin to lasers in home and public spaces which focus on a certain square centimeter on the back of the phone. Perhaps most surfaces will allow you to charge the phone.
 
+* BCI
+* Humanoid Robots
+* Cancer
+* Fusion
+* Extraterrestrial Life
+* Mars
+
 ## Robotics
 
 ## Energy
